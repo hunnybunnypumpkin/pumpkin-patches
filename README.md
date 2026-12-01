@@ -11,6 +11,13 @@ See the [Reseam docs](https://reseam.app/docs/authoring/start/) for patch author
 ## Patches
 
 <!-- patches:start -->
+
+### `com.riffsy.FBMGIFApp`
+
+| Name | Description | Version pins |
+| --- | --- | --- |
+| Download GIF Patch | Adds a Download button to the GIF share sheet to save GIFs directly to your device. | None |
+
 <!-- patches:end -->
 
 ## Setup
