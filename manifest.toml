@@ -1,5 +1,5 @@
 [bundle]
-name = "example-patches"
-author = "Your Name"
-description = "Example patches for Reseam"
+name = "pumpkin-patches"
+author = "hunnybunny_pumpkin"
+description = "Low effort patches with Reseam"
 format_version = 1

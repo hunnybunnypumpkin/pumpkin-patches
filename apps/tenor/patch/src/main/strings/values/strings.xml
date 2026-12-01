@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="download_gif">Download GIF Patch</string>
+    <string name="download_gif_description">Adds a Download button to the GIF share sheet to save GIFs directly to your device.</string>
+</resources>
