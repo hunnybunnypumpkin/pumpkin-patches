@@ -12,6 +12,12 @@ See the [Reseam docs](https://reseam.app/docs/authoring/start/) for patch author
 
 <!-- patches:start -->
 
+### `com.cricbuzz.android`
+
+| Name | Description | Version pins |
+| --- | --- | --- |
+| Unlock Cricbuzz Premium | Unlocks ad-free access, exclusive articles, and premium features. | None |
+
 ### `com.riffsy.FBMGIFApp`
 
 | Name | Description | Version pins |
