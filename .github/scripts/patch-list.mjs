@@ -81,7 +81,7 @@ const sortedKeys = [...groups.keys()].sort((a, b) => {
 
 const tables = sortedKeys
 	.map((pkg) => {
-		const heading = pkg === null ? 'Universal' : `\`${escapeHtml(pkg)}\``;
+		const heading = pkg === null ? '<strong>Universal</strong>' : `<code>${escapeHtml(pkg)}</code>`;
 		const rows = [...(groups.get(pkg) ?? [])]
 			.sort((a, b) => {
 				const byName = compareText(a.patch.name ?? '', b.patch.name ?? '');
@@ -93,12 +93,16 @@ const tables = sortedKeys
 				return `| ${cell(patch.name)} | ${cell(patch.description)} | ${cell(pins)} |`;
 			});
 
+		const countLabel = rows.length === 1 ? '1 patch' : `${rows.length} patches`;
 		return [
-			`### ${heading}`,
+			'<details>',
+			`<summary>${heading} (${countLabel})</summary>`,
 			'',
 			'| Name | Description | Version pins |',
 			'| --- | --- | --- |',
 			...rows,
+			'',
+			'</details>',
 		].join('\n');
 	})
 	.join('\n\n');
