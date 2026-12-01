@@ -1,0 +1,1 @@
+reseamStrings { objectName = "app.muvizedge.patches.MuvizedgePatchStrings" }
