@@ -2,7 +2,7 @@
   <img src="https://reseam.app/logo.svg" alt="Reseam logo" width="96">
 </p>
 
-<h1 align="center">Your Patch Bundle Name</h1>
+<h1 align="center">Pumpkin patches</h1>
 
 Patches for [Reseam](https://reseam.app) built and signed with `app.reseam.workspace`.
 
