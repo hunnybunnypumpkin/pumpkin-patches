@@ -12,23 +12,41 @@ See the [Reseam docs](https://reseam.app/docs/authoring/start/) for patch author
 
 <!-- patches:start -->
 
-### `com.cricbuzz.android`
+<details>
+<summary><code>com.a0soft.gphone.uninstaller</code> (1 patch)</summary>
+
+| Name | Description | Version pins |
+| --- | --- | --- |
+| Unlock App Usage PRO | Unlocks PRO feature. | None |
+
+</details>
+
+<details>
+<summary><code>com.cricbuzz.android</code> (1 patch)</summary>
 
 | Name | Description | Version pins |
 | --- | --- | --- |
 | Unlock Cricbuzz Premium | Unlocks ad-free access, exclusive articles, and premium features. | None |
 
-### `com.riffsy.FBMGIFApp`
+</details>
+
+<details>
+<summary><code>com.riffsy.FBMGIFApp</code> (1 patch)</summary>
 
 | Name | Description | Version pins |
 | --- | --- | --- |
 | Download GIF Patch | Adds a Download button to the GIF share sheet to save GIFs directly to your device. | None |
 
-### `com.sparkine.muvizedge`
+</details>
+
+<details>
+<summary><code>com.sparkine.muvizedge</code> (1 patch)</summary>
 
 | Name | Description | Version pins |
 | --- | --- | --- |
 | Unlock Muviz Edge Pro | Unlocks all Pro themes, visualizers, and customizations. | None |
+
+</details>
 
 <!-- patches:end -->
 
