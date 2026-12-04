@@ -16,7 +16,7 @@ val allAccessPass = method("allAccessPass") {
 
 val unlockAllAccess = patch(MuvizedgePatchStrings.unlockPremium) {
     description(MuvizedgePatchStrings.unlockPremiumDescription)
-    dependsOn(ExternalPatch("reseam-patches", "app.reseam.patches.universal.removePairip"))
+    dependsOn(ExternalPatch("identity-crisis", "top.madkarma.patches.universal.pairip.removePairip"))
     compatibleWith("com.sparkine.muvizedge")
 
     execute {

@@ -36,7 +36,7 @@ private val skipGateResult = updateLicenseState.point("skipGateResult") {
 
 val forceProLicense = patch(AppUsagePatchStrings.forceProLicense) {
     description(AppUsagePatchStrings.forceProLicenseDescription)
-    dependsOn(ExternalPatch("reseam-patches", "app.reseam.patches.universal.removePairip"))
+    dependsOn(ExternalPatch("identity-crisis", "top.madkarma.patches.universal.pairip.removePairip"))
     dependsOn(ExternalPatch("reseam-patches", "app.reseam.patches.universal.spoofSignature"))
     compatibleWith("com.a0soft.gphone.uninstaller")
 
