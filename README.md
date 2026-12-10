@@ -22,6 +22,15 @@ See the [Reseam docs](https://reseam.app/docs/authoring/start/) for patch author
 </details>
 
 <details>
+<summary><code>com.botaotrick.nickshock</code> (1 patch)</summary>
+
+| Name | Description | Version pins |
+| --- | --- | --- |
+| Unlock Trick Button PRO | Unlocks the PRO features. | None |
+
+</details>
+
+<details>
 <summary><code>com.cricbuzz.android</code> (1 patch)</summary>
 
 | Name | Description | Version pins |
