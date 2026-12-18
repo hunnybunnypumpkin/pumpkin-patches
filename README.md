@@ -58,11 +58,22 @@ See the [Reseam docs](https://reseam.app/docs/authoring/start/) for patch author
 </details>
 
 <details>
-<summary><code>mega.privacy.android.app</code> (1 patch)</summary>
+<summary><code>im.wekiki.aikeyboard</code> (2 patches)</summary>
+
+| Name | Description | Version pins |
+| --- | --- | --- |
+| Disable telemetry | Disables AppsFlyer, Google App Measurement, Firebase Crashlytics, and Facebook SDK telemetry. | None |
+| Unlock Kiki Keyboard Premium | Unlock VIP (Server sided features won't work) | None |
+
+</details>
+
+<details>
+<summary><code>mega.privacy.android.app</code> (2 patches)</summary>
 
 | Name | Description | Version pins |
 | --- | --- | --- |
 | Disable ads and trackers | Disables Google AdMob/Mobile Ads, UMP consent, Firebase Analytics/Crashlytics, and MEGA event tracking. | None |
+| Exit on link back | Exits MEGA instead of showing the Sign up / Log in screen when pressing Back after opening a link while signed out. | None |
 
 </details>
 
