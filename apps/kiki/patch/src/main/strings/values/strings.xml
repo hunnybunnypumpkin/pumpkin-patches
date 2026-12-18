@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="unlock_premium">Unlock Kiki Keyboard Premium</string>
+    <string name="unlock_premium_description">Unlock VIP (Server sided features won\'t work)</string>
+    <string name="disable_telemetry">Disable telemetry</string>
+    <string name="disable_telemetry_description">Disables AppsFlyer, Google App Measurement, Firebase Crashlytics, and Facebook SDK telemetry.</string>
+</resources>
