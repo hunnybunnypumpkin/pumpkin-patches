@@ -57,6 +57,15 @@ See the [Reseam docs](https://reseam.app/docs/authoring/start/) for patch author
 
 </details>
 
+<details>
+<summary><code>mega.privacy.android.app</code> (1 patch)</summary>
+
+| Name | Description | Version pins |
+| --- | --- | --- |
+| Disable ads and trackers | Disables Google AdMob/Mobile Ads, UMP consent, Firebase Analytics/Crashlytics, and MEGA event tracking. | None |
+
+</details>
+
 <!-- patches:end -->
 
 ## Setup
