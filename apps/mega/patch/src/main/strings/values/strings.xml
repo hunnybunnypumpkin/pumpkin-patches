@@ -2,4 +2,6 @@
 <resources>
     <string name="disable_ads_and_trackers">Disable ads and trackers</string>
     <string name="disable_ads_and_trackers_description">Disables Google AdMob/Mobile Ads, UMP consent, Firebase Analytics/Crashlytics, and MEGA event tracking.</string>
+    <string name="exit_on_link_back">Exit on link back</string>
+    <string name="exit_on_link_back_description">Exits MEGA instead of showing the Sign up / Log in screen when pressing Back after opening a link while signed out.</string>
 </resources>
