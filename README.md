@@ -68,11 +68,12 @@ See the [Reseam docs](https://reseam.app/docs/authoring/start/) for patch author
 </details>
 
 <details>
-<summary><code>mega.privacy.android.app</code> (2 patches)</summary>
+<summary><code>mega.privacy.android.app</code> (3 patches)</summary>
 
 | Name | Description | Version pins |
 | --- | --- | --- |
 | Disable ads and trackers | Disables Google AdMob/Mobile Ads, UMP consent, Firebase Analytics/Crashlytics, and MEGA event tracking. | None |
+| Disable video volume and brightness gestures | Disables swipe gestures that change volume and brightness while playing videos in MEGA. | None |
 | Exit on link back | Exits MEGA instead of showing the Sign up / Log in screen when pressing Back after opening a link while signed out. | None |
 
 </details>
