@@ -37,8 +37,13 @@ private val appsFlyerIsStopped = method("appsFlyerIsStopped") {
     name("isStopped")
 }
 
-private val measurementEnqueue = method("measurementEnqueue") {
-    inClass(klass("Lcom/google/android/gms/internal/measurement/zzee;"))
+private val measurementInit = method("measurementInit") {
+    strings("FA", "google_app_id")
+    params("android.content.Context", "java.lang.String", "java.lang.String", "java.lang.String", "android.os.Bundle")
+}
+
+internal val measurementEnqueue = method("measurementEnqueue") {
+    inClass(klass(measurementInit.owner))
     calls { name("execute") }
     returns(Type.Void)
 }

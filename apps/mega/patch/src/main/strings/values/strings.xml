@@ -4,4 +4,6 @@
     <string name="disable_ads_and_trackers_description">Disables Google AdMob/Mobile Ads, UMP consent, Firebase Analytics/Crashlytics, and MEGA event tracking.</string>
     <string name="exit_on_link_back">Exit on link back</string>
     <string name="exit_on_link_back_description">Exits MEGA instead of showing the Sign up / Log in screen when pressing Back after opening a link while signed out.</string>
+    <string name="disable_video_volume_brightness_gestures">Disable video volume and brightness gestures</string>
+    <string name="disable_video_volume_brightness_gestures_description">Disables swipe gestures that change volume and brightness while playing videos in MEGA.</string>
 </resources>
