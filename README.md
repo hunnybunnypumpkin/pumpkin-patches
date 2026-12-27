@@ -37,6 +37,15 @@ Patches for [Reseam](https://reseam.app) built and signed with `app.reseam.works
 </details>
 
 <details>
+<summary><code>com.mventus.selfcare.activity</code> (1 patch)</summary>
+
+| Name | Description | Version pins |
+| --- | --- | --- |
+| Bypass root detection | Circumvents RootBeer, JusPay, and FontsOptimiser security alert checks. | None |
+
+</details>
+
+<details>
 <summary><code>com.riffsy.FBMGIFApp</code> (1 patch)</summary>
 
 | Name | Description | Version pins |
