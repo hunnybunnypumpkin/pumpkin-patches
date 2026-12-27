@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bypass_security_checks">Bypass security checks</string>
+    <string name="bypass_security_checks_description">Disables DigiLocker root, Frida, emulator, USB debugging, developer mode, and Talsec threat dialogs.</string>
+</resources>
