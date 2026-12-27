@@ -1,13 +1,10 @@
-<p align="center">
+<p style="text-align: center;">
   <img src="https://reseam.app/logo.svg" alt="Reseam logo" width="96">
 </p>
 
-<h1 align="center">Pumpkin patches</h1>
+<h1 style="text-align: center;">Pumpkin patches</h1>
 
-Patches for [Reseam](https://reseam.app) built and signed with `app.reseam.workspace`.
-
-See the [Reseam docs](https://reseam.app/docs/authoring/start/) for patch authoring and bundle details.
-
+Patches for [Reseam](https://reseam.app) built and signed with `app.reseam.workspace`
 ## Patches
 
 <!-- patches:start -->
@@ -94,6 +91,6 @@ See the [Reseam docs](https://reseam.app/docs/authoring/start/) for patch author
 reseam bundle list build/reseam/<your-bundle>.reseam
 reseam patch app.apk \
   --bundle build/reseam/<your-bundle>.reseam \
-  --trust <public key> \
+  --trust 05a4bf83c437d723605ca86413797fd4392a77c2f5717dff585f33f0f6c4bb4a \
   --enable "<Your Name Patch>" \
   --output patched.apk

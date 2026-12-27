@@ -12,7 +12,7 @@ pluginManagement {
 }
 
 plugins {
-    id("app.reseam.workspace") version "1.6.1"
+    id("app.reseam.workspace") version "1.7.0"
 }
 
 rootProject.name = "pumpkin-patches"
