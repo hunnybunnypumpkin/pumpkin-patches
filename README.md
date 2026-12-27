@@ -1,10 +1,14 @@
-<p style="text-align: center;">
-  <img src="https://reseam.app/logo.svg" alt="Reseam logo" width="96">
+<div align="center">
+  <img src="./.github/assets/pumpkin-logo.svg" alt="Pumpkin Patches logo" width="200" />
+  <h2>Pumpkin Patches</h2>
+</div>
+
+<p align="center">Patches for <a href="https://reseam.app">Reseam</a> built and signed with `app.reseam.workspace`</p>
+
+<p align="center">
+  <a href="https://reseam.app/add/?url=https%3A%2F%2Fgithub.com%2Fhunnybunnypumpkin%2Fpumpkin-patches"><img src="./.github/assets/add-to-reseam.svg" alt="Add to Reseam" height="48"></a>
 </p>
 
-<h1 style="text-align: center;">Pumpkin patches</h1>
-
-Patches for [Reseam](https://reseam.app) built and signed with `app.reseam.workspace`
 ## Patches
 
 <!-- patches:start -->
@@ -112,3 +116,8 @@ reseam patch app.apk \
   --trust 05a4bf83c437d723605ca86413797fd4392a77c2f5717dff585f33f0f6c4bb4a \
   --enable "<Your Name Patch>" \
   --output patched.apk
+```
+
+## License
+
+Project-owned code is licensed under [AGPL-3.0-or-later](LICENSE).
