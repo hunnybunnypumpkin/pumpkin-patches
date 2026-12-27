@@ -37,6 +37,15 @@ Patches for [Reseam](https://reseam.app) built and signed with `app.reseam.works
 </details>
 
 <details>
+<summary><code>com.digilocker.android</code> (1 patch)</summary>
+
+| Name | Description | Version pins |
+| --- | --- | --- |
+| Bypass security checks | Disables DigiLocker root, Frida, emulator, USB debugging, developer mode, and Talsec threat dialogs. | None |
+
+</details>
+
+<details>
 <summary><code>com.mventus.selfcare.activity</code> (1 patch)</summary>
 
 | Name | Description | Version pins |
