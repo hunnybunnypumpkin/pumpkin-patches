@@ -1,0 +1,1 @@
+reseamStrings { objectName = "app.vi.patches.ViPatchStrings" }
