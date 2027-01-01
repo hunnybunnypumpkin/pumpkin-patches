@@ -32,6 +32,15 @@
 </details>
 
 <details>
+<summary><code>com.bytedz.fileorganizer</code> (1 patch)</summary>
+
+| Name | Description | Version pins |
+| --- | --- | --- |
+| Unlock File Organizer Premium | Removes PairIP checks and unlocks File Organizer Premium | None |
+
+</details>
+
+<details>
 <summary><code>com.cricbuzz.android</code> (1 patch)</summary>
 
 | Name | Description | Version pins |
