@@ -50,6 +50,15 @@
 </details>
 
 <details>
+<summary><code>com.eclipsim.gpsstatus2</code> (1 patch)</summary>
+
+| Name | Description | Version pins |
+| --- | --- | --- |
+| Unlock Pro | Removes PairIP checks and unlocks GPS Status Pro features | None |
+
+</details>
+
+<details>
 <summary><code>com.mventus.selfcare.activity</code> (1 patch)</summary>
 
 | Name | Description | Version pins |
